@@ -25,4 +25,4 @@ underline
 #F28C38
 
 logos
-#445c42
+#3f5c41
