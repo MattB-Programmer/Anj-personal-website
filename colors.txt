@@ -1,12 +1,15 @@
 HEX COLORS
 ================
-background header
+background header/hero
 #f6f4ed
 
 darker background version
 #EBE9E2
 
-logo/title and main font color
+main background
+whitesmoke
+
+logo/title and main font color header
 #283f34
 
 header links
@@ -26,3 +29,6 @@ underline
 
 logos
 #3f5c41
+
+footer text
+#C4CEC5

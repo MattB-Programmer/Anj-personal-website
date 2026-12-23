@@ -13,10 +13,13 @@
 
     <body>
         <header class="header">
-            <a href="home-page.html" class="logo">
+            <a href="home-page.html" class="logo-area">
                 <img src="images/MainLogo.png" alt="Website logo" class="logo-image">
-                <h1>Anjana Rajhandary</h1>
-                <span>Healthy Habits for Everyday Wellbeing</span>
+
+                <div class="logo-text-area">
+                    <h1>Anjana Rajhandary</h1>
+                    <span>Healthy Habits for Everyday Wellbeing</span>
+                </div>
             </a>
 
             <nav class="header-links">
@@ -28,21 +31,18 @@
 
                 <div class="socials-header">
                     <a href="https://www.facebook.com/" target="_blank">
-                        <img src="images/socialmedia_logos/facebook_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/facebook_inverted.webp" class="socialmedia-logo-header">
                     </a>
                     <a href="https://www.instagram.com/anjyrajy/" target="_blank">
-                        <img src="images/socialmedia_logos/instagram_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/instagram.webp" class="socialmedia-logo-header">
                     </a>
                     <a href="https://www.twitter.com/" target="_blank">
-                        <img src="images/socialmedia_logos/twitter_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/twitter.webp" class="socialmedia-logo-header">
                     </a>
                     <a href="https://www.linkedin.com/" target="_blank">
-                        <img src="images/socialmedia_logos/linkedin_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/linkedin_inverted.webp" class="socialmedia-logo-header">
                     </a>
                 </div>
-                <!--
-                <a href="articles-page.html">ARTICLES</a>
-                -->
             </nav>
         </header>
 
@@ -51,6 +51,7 @@
             <section class="hero-contact-page">
                 <div class="contact-page-description">
                     <h1>Let's Connect</h1>
+                    <hr class="orange-line">
                     <p>Whether you’re ready to book a 1:1 yoga session, curious about how an 
                         Ayurvedic consultation can fit into your daily routine, or aren’t sure where to 
                         start, I’d love to hear from you.
@@ -62,11 +63,19 @@
                         hours with next steps and available times.
                     </p>
                 </div>
+                
                 <img src="images/yoga_photos/personal-photo1.jpg">
+
+                
             </section>
+            
 
             <section class="contact-section">
-                <div class="contact-form">
+                <form class="contact-form"
+                    action="formspree url with id"
+                    method="post">
+                    
+
                     <h2>Contact Information</h2>
 
                     <div class="row1">
@@ -85,6 +94,7 @@
                         <div class="contact-input">
                             <label for="plan-selection">I'm Interested In</label>
                             <select id="plan-selection" name="interest" required>
+                                <option value="" disabled selected>Select a service</option>
                                 <option value="yoga">1:1 Yoga (In-Person or Virtual)</option>
                                 <option value="ayurveda">Ayurvedic Wellness Consultation</option>
                                 <option value="not-sure">Not sure yet — help me choose</option>
@@ -100,41 +110,75 @@
                     </div>
 
                     <button type="submit">Send Message →</button>
+                </form>
+            </section>
+
+            <section class="stay-connected-layer">
+                <img src="images/MainLogo.png" class="logo-image">
+                <div class="message">
+                    <h5>LET'S STAY CONNECTED</h5>
+                    <p>Get weekly tips on <strong>Ayurveda</strong>, <strong>yoga</strong>, and <strong>mindful living</strong>.</p>
                 </div>
+
+                <form class="email-input-area"
+                    action="mailerlite url here"
+                    method="post">
+
+                    <input type="email" 
+                    placeholder="Your email address" 
+                    id="email-input"
+                    name="fields[email]"
+                    aria-label="Email address"
+                    required>
+
+
+                    <button type="submit" id="email-submit">SUBSCRIBE</button>
+                </form>
             </section>
         </main>
 
         <footer>
-            <div class="leftside-footer">
-                <div class="contact-me">
-                    <span>Come Say Hello!</span>
-                    <a href="" class="contact-button-footer">CONTACT ME</a>
+            <div class="logo-area-footer">
+                <img src="images/MainLogo_white.webp" alt="Website logo" class="logo-image">
+                <span>Anjana Rajhandary</span>
+            </div>
+
+            <div class="center-section">
+                <div class="quick-links">
+                    <a href="yoga-page.html">Yoga</a>
+                    <a href="ayurveda-page.html">Ayurveda</a>
+                    <a href="about-page.html">About Me</a>
+                    <a href="contact-page.html">Contact</a>    
                 </div>
+
                 <hr class="footer-line">
+
                 <div class="copyright">
                     <p>&copy; <span id="year"></span> Anjana Rajhandary | All rights reserved</p>
-
                     <script>
                         document.getElementById("year").textContent = new Date().getFullYear();
                     </script>
                 </div>
             </div>
 
-            
-            <div class="socials">
-                
-                <a href="https://www.facebook.com/" target="_blank">
-                    <img src="images/socialmedia_logos/facebook.png" class="socialmedia-logo">
-                </a>
-                <a href="https://www.instagram.com/anjyrajy/" target="_blank">
-                    <img src="images/socialmedia_logos/instagram.png" class="socialmedia-logo">
-                </a>
-                <a href="https://www.twitter.com/" target="_blank">
-                    <img src="images/socialmedia_logos/twitter.png" class="socialmedia-logo">
-                </a>
-                <a href="https://www.linkedin.com/" target="_blank">
-                    <img src="images/socialmedia_logos/linkedin.png" class="socialmedia-logo">
-                </a>
+
+            <div class="contact-me-section">
+                <a href="contact-page.html">Come Say Hello!</a>
+
+                <div class="socials">
+                    <a href="https://www.facebook.com/" target="_blank">
+                        <img src="images/socialmedia_logos/facebook_white.png" class="socialmedia-logo">
+                    </a>
+                    <a href="https://www.instagram.com/anjyrajy/" target="_blank">
+                        <img src="images/socialmedia_logos/instagram_white.png" class="socialmedia-logo">
+                    </a>
+                    <a href="https://www.twitter.com/" target="_blank">
+                        <img src="images/socialmedia_logos/twitter_white.png" class="socialmedia-logo">
+                    </a>
+                    <a href="https://www.linkedin.com/" target="_blank">
+                        <img src="images/socialmedia_logos/linkedin_white.png" class="socialmedia-logo">
+                    </a>
+                </div>
             </div>
         </footer>
     </body>

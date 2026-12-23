@@ -12,10 +12,13 @@
     </head>
     <body>
         <header class="header">
-            <a href="home-page.html" class="logo">
+            <a href="home-page.html" class="logo-area">
                 <img src="images/MainLogo.png" alt="Website logo" class="logo-image">
-                <h1>Anjana Rajhandary</h1>
-                <span>Healthy Habits for Everyday Wellbeing</span>
+
+                <div class="logo-text-area">
+                    <h1>Anjana Rajhandary</h1>
+                    <span>Healthy Habits for Everyday Wellbeing</span>
+                </div>
             </a>
 
             <nav class="header-links">
@@ -27,21 +30,18 @@
 
                 <div class="socials-header">
                     <a href="https://www.facebook.com/" target="_blank">
-                        <img src="images/socialmedia_logos/facebook_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/facebook_inverted.webp" class="socialmedia-logo-header">
                     </a>
                     <a href="https://www.instagram.com/anjyrajy/" target="_blank">
-                        <img src="images/socialmedia_logos/instagram_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/instagram.webp" class="socialmedia-logo-header">
                     </a>
                     <a href="https://www.twitter.com/" target="_blank">
-                        <img src="images/socialmedia_logos/twitter_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/twitter.webp" class="socialmedia-logo-header">
                     </a>
                     <a href="https://www.linkedin.com/" target="_blank">
-                        <img src="images/socialmedia_logos/linkedin_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/linkedin_inverted.webp" class="socialmedia-logo-header">
                     </a>
                 </div>
-                <!--
-                <a href="articles-page.html">ARTICLES</a>
-                -->
             </nav>
         </header>
 
@@ -51,6 +51,7 @@
                 <div class="top-section">
                     <h1>Practical Yoga for Busy Lives</h1>
                     <span>Build Strength, Mobility & Calm</span>
+                    <hr class="orange-line">
                     <p>You don't need 90 minutes on a mat—or the ability to touch your toes—to feel the physical
                          and mental benefits of yoga. When your schedule is packed,
                          and your nervous system is running on overdrive,
@@ -64,6 +65,7 @@
                     <div class="value-driver-section">
                         <div class="value-driver-description">
                             <h2>What You Get From Every Session</h2>
+                            <hr class="orange-line">
                             <p>My classes strip away the intimidation
                                 and rigid rules of modern fitness culture. Grounded in
                                 traditional Hatha, Vinyasa, Yin, and Restorative yoga and
@@ -112,7 +114,7 @@
                                 <li>At My Place: $85 single<br>$300 for 4 sessions (Save $40)</li>
                                 <li>At Your Place: $100 single<br>$360 for 4 sessions (Save $40)</li>
                             </ul>
-                            <a href="mailto:your@email.com?subject=1:1%20Virtual%20Yoga%20Inquiry">Inquire About In-Person Yoga →</a>
+                            <a href="mailto:anjana.rajbhandary@gmail.com?subject=1:1%20Virtual%20Yoga%20Inquiry">Inquire About In-Person Yoga →</a>
                         </div>
                     </div>
                 
@@ -142,7 +144,7 @@
                                 <li>$270 for 4 sessions (Save $30)</li>
                             </ul>
 
-                            <a href="mailto:your@email.com?subject=1:1%20Virtual%20Yoga%20Inquiry">Inquire About Virtual Yoga →</a>
+                            <a href="mailto:anjana.rajbhandary@gmail.com?subject=1:1%20Virtual%20Yoga%20Inquiry">Inquire About Virtual Yoga →</a>
                         </div>
                     </div>
                 </div>
@@ -151,38 +153,73 @@
             </section>
 
             <img src="images/yoga_photos/yoga_photo2.jpg" class="yoga-page-img2">
+
+            <section class="stay-connected-layer">
+                <img src="images/MainLogo.png" class="logo-image">
+                <div class="message">
+                    <h5>LET'S STAY CONNECTED</h5>
+                    <p>Get weekly tips on <strong>Ayurveda</strong>, <strong>yoga</strong>, and <strong>mindful living</strong>.</p>
+                </div>
+
+                <form class="email-input-area"
+                    action="mailerlite url here"
+                    method="post">
+
+                    <input type="email" 
+                    placeholder="Your email address" 
+                    id="email-input"
+                    name="fields[email]"
+                    aria-label="Email address"
+                    required>
+
+
+                    <button type="submit" id="email-submit">SUBSCRIBE</button>
+                </form>
+            </section>
         </main>
 
         <footer>
-            <div class="leftside-footer">
-                <div class="contact-me">
-                    <span>Come Say Hello!</span>
-                    <a href="" class="contact-button-footer">CONTACT ME</a>
+            <div class="logo-area-footer">
+                <img src="images/MainLogo_white.webp" alt="Website logo" class="logo-image">
+                <span>Anjana Rajhandary</span>
+            </div>
+
+            <div class="center-section">
+                <div class="quick-links">
+                    <a href="yoga-page.html">Yoga</a>
+                    <a href="ayurveda-page.html">Ayurveda</a>
+                    <a href="about-page.html">About Me</a>
+                    <a href="contact-page.html">Contact</a>    
                 </div>
+
                 <hr class="footer-line">
+
                 <div class="copyright">
                     <p>&copy; <span id="year"></span> Anjana Rajhandary | All rights reserved</p>
-
                     <script>
                         document.getElementById("year").textContent = new Date().getFullYear();
                     </script>
                 </div>
             </div>
 
-            
-            <div class="socials">
-                <a href="https://www.facebook.com/" target="_blank">
-                    <img src="images/socialmedia_logos/facebook.png" class="socialmedia-logo">
-                </a>
-                <a href="https://www.instagram.com/anjyrajy/" target="_blank">
-                    <img src="images/socialmedia_logos/instagram.png" class="socialmedia-logo">
-                </a>
-                <a href="https://www.twitter.com/" target="_blank">
-                    <img src="images/socialmedia_logos/twitter.png" class="socialmedia-logo">
-                </a>
-                <a href="https://www.linkedin.com/" target="_blank">
-                    <img src="images/socialmedia_logos/linkedin.png" class="socialmedia-logo">
-                </a>
+
+            <div class="contact-me-section">
+                <a href="contact-page.html">Come Say Hello!</a>
+
+                <div class="socials">
+                    <a href="https://www.facebook.com/" target="_blank">
+                        <img src="images/socialmedia_logos/facebook_white.png" class="socialmedia-logo">
+                    </a>
+                    <a href="https://www.instagram.com/anjyrajy/" target="_blank">
+                        <img src="images/socialmedia_logos/instagram_white.png" class="socialmedia-logo">
+                    </a>
+                    <a href="https://www.twitter.com/" target="_blank">
+                        <img src="images/socialmedia_logos/twitter_white.png" class="socialmedia-logo">
+                    </a>
+                    <a href="https://www.linkedin.com/" target="_blank">
+                        <img src="images/socialmedia_logos/linkedin_white.png" class="socialmedia-logo">
+                    </a>
+                </div>
             </div>
         </footer>
     </body>

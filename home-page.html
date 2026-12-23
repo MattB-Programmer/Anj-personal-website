@@ -12,10 +12,13 @@
     </head>
     <body>
         <header class="header">
-            <a href="home-page.html" class="logo">
+            <a href="home-page.html" class="logo-area">
                 <img src="images/MainLogo.png" alt="Website logo" class="logo-image">
-                <h1>Anjana Rajhandary</h1>
-                <span>Healthy Habits for Everyday Wellbeing</span>
+
+                <div class="logo-text-area">
+                    <h1>Anjana Rajhandary</h1>
+                    <span>Healthy Habits for Everyday Wellbeing</span>
+                </div>
             </a>
 
             <nav class="header-links">
@@ -27,21 +30,18 @@
 
                 <div class="socials-header">
                     <a href="https://www.facebook.com/" target="_blank">
-                        <img src="images/socialmedia_logos/facebook_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/facebook_inverted.webp" class="socialmedia-logo-header">
                     </a>
                     <a href="https://www.instagram.com/anjyrajy/" target="_blank">
-                        <img src="images/socialmedia_logos/instagram_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/instagram.webp" class="socialmedia-logo-header">
                     </a>
                     <a href="https://www.twitter.com/" target="_blank">
-                        <img src="images/socialmedia_logos/twitter_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/twitter.webp" class="socialmedia-logo-header">
                     </a>
                     <a href="https://www.linkedin.com/" target="_blank">
-                        <img src="images/socialmedia_logos/linkedin_black.png" class="socialmedia-logo-header">
+                        <img src="images/socialmedia_logos/linkedin_inverted.webp" class="socialmedia-logo-header">
                     </a>
                 </div>
-                <!--
-                <a href="articles-page.html">ARTICLES</a>
-                -->
             </nav>
         </header>
 
@@ -74,13 +74,6 @@
                                 <p>Science of Nature</p>
                                 <a href="ayurveda-page.html" class="pillar-button">Book an Ayurvedic Consultation</a>
                             </div>
-                            <!--
-                            <div class="descriptor">
-                                <img src="images/yoga_icons_individual/atom_icon.png" alt="" class="descriptorImg">
-                                <h6>Holistic Wellness</h6>
-                                <p>Stress & Resilience</p>
-                            </div>
-                        -->
                         </div>
                         <p id="healthy-habits">Building Healthy Habits for Everyday Wellbeing.</p>
                     </div>
@@ -95,36 +88,7 @@
 
             <section class="published-in-section">
                 <h3>PUBLISHED IN</h3>
-            
                 
-                <!-- <nav class="logo-row">
-                    <a href="">
-                        <img src="images/publisher_logos/Chicago_Tribune_logo.png" class="publisher-logo">
-                    </a>
-                    <a href="">
-                        <img src="images/publisher_logos/HuffPost_logo.png" class="publisher-logo">                    
-                    </a>
-                    <a href="">
-                        <img src="images/publisher_logos/NEPYORK_logo.png" class="publisher-logo">
-                    </a>
-                    <a href="">
-                        <img src="images/publisher_logos/Yoga_Journal_logo.png" class="publisher-logo">
-                    </a>
-                    <a href="">
-                        <img src="images/publisher_logos/Nepali_Times_logo.png" class="publisher-logo">
-                    </a>
-                    <a href="">
-                        <img src="images/publisher_logos/OmYoga_logo.png" class="publisher-logo">
-                    </a>
-                    <a href="">
-                        <img src="images/publisher_logos/TODAY_logo.png" class="publisher-logo">
-                    </a>
-                    <a href="">
-                        <img src="images/publisher_logos/Glam_logo.png" class="publisher-logo">
-                    </a>
-                </nav> -->
-                
-
                 <nav class="logo-row">
                     <a href="https://www.chicagotribune.com/author/anjana-rajbhandary/" target="_blank">
                         <img src="images/Publisher_logos-green/Chicago_Tribune.png" class="publisher-logo">
@@ -156,7 +120,7 @@
             <section class="reviews">
                 <h3>CLIENT TESTIMONIALS</h3>
                 <hr class="orange-line">
-                <h5>What Students Are Saying</h5>
+                <h5>What Students Are Saying:</h5>
                 <div class="review-grid">
                     <span class="review-card">“Anj created such a peaceful and enjoyable yoga session! She incorporated interesting yoga history along with different poses and exercises, making the experience both relaxing and informative. She is very instructional while also making everyone feel comfortable asking questions and sharing feedback. I genuinely enjoyed my session with her and would definitely recommend her!”<br><br><strong>— Daija C.</strong></span>
                     <span class="review-card">“Yoga with Anjana was a peaceful refresh to my day. Her style of teaching was calming, yet challenging. The insights and coaching she provided helped me to strengthen my practice and teach me how different poses can benefit my health and mental wellness. I look forward to class with her again soon!”<br><br><strong>— Catherine G.</strong></span>
@@ -174,43 +138,65 @@
                     <h5>LET'S STAY CONNECTED</h5>
                     <p>Get weekly tips on <strong>Ayurveda</strong>, <strong>yoga</strong>, and <strong>mindful living</strong>.</p>
                 </div>
-                <div class="email-input-area">
-                    <input type="email" placeholder="Your email address" id="email-input">
-                    <button type="button" id="email-submit">JOIN THE COMMUNITY</button>
-                </div>
+
+                <form class="email-input-area"
+                    action="mailerlite url here"
+                    method="post">
+
+                    <input type="email" 
+                    placeholder="Your email address" 
+                    id="email-input"
+                    name="fields[email]"
+                    aria-label="Email address"
+                    required>
+
+
+                    <button type="submit" id="email-submit">SUBSCRIBE</button>
+                </form>
             </section>
         </main>
         <footer>
-            <div class="leftside-footer">
-                <div class="contact-me">
-                    <span>Come Say Hello!</span>
-                    <a href="" class="contact-button-footer">CONTACT ME</a>
+            <div class="logo-area-footer">
+                <img src="images/MainLogo_white.webp" alt="Website logo" class="logo-image">
+                <span>Anjana Rajhandary</span>
+            </div>
+
+            <div class="center-section">
+                <div class="quick-links">
+                    <a href="yoga-page.html">Yoga</a>
+                    <a href="ayurveda-page.html">Ayurveda</a>
+                    <a href="about-page.html">About Me</a>
+                    <a href="contact-page.html">Contact</a>    
                 </div>
+
                 <hr class="footer-line">
+
                 <div class="copyright">
                     <p>&copy; <span id="year"></span> Anjana Rajhandary | All rights reserved</p>
-
                     <script>
                         document.getElementById("year").textContent = new Date().getFullYear();
                     </script>
                 </div>
             </div>
 
-            
-            <div class="socials">
-                
-                <a href="https://www.facebook.com/" target="_blank">
-                    <img src="images/socialmedia_logos/facebook.png" class="socialmedia-logo">
-                </a>
-                <a href="https://www.instagram.com/anjyrajy/" target="_blank">
-                    <img src="images/socialmedia_logos/instagram.png" class="socialmedia-logo">
-                </a>
-                <a href="https://www.twitter.com/" target="_blank">
-                    <img src="images/socialmedia_logos/twitter.png" class="socialmedia-logo">
-                </a>
-                <a href="https://www.linkedin.com/" target="_blank">
-                    <img src="images/socialmedia_logos/linkedin.png" class="socialmedia-logo">
-                </a>
+
+            <div class="contact-me-section">
+                <a href="contact-page.html">Come Say Hello!</a>
+
+                <div class="socials">
+                    <a href="https://www.facebook.com/" target="_blank">
+                        <img src="images/socialmedia_logos/facebook_white.png" class="socialmedia-logo">
+                    </a>
+                    <a href="https://www.instagram.com/anjyrajy/" target="_blank">
+                        <img src="images/socialmedia_logos/instagram_white.png" class="socialmedia-logo">
+                    </a>
+                    <a href="https://www.twitter.com/" target="_blank">
+                        <img src="images/socialmedia_logos/twitter_white.png" class="socialmedia-logo">
+                    </a>
+                    <a href="https://www.linkedin.com/" target="_blank">
+                        <img src="images/socialmedia_logos/linkedin_white.png" class="socialmedia-logo">
+                    </a>
+                </div>
             </div>
         </footer>
     </body>
